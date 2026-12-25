@@ -2,13 +2,19 @@
 
 Việt Hàn Âu Hàn Spa is a bilingual digital service platform for a wellness and professional training business. Visitors can explore treatments, compare service details, browse courses and articles, and send a preferred appointment time to reception. Staff manage the catalog, editorial content, and incoming requests in a separate workspace.
 
-![Three stages of the spa platform: explore services and courses, request a preferred appointment time, and follow up in reception](assets/readme/digital-service-experience.webp)
+[Visit Việt Hàn Âu Hàn Spa](https://viethanauhanspa.com) · [Read the portfolio case study](https://billytran-portfolio.netlify.app/en/work/spa-booking-content-platform)
 
-_Conceptual illustration of the customer journey and reception handoff._
+![Việt Hàn Âu Hàn Spa live sanctuary homepage featuring brand crest, warm interior atmosphere, serif typography, and booking call-to-action](assets/readme/spa-live-hero.webp)
+
+_Live Vietnamese homepage captured read-only from `viethanauhanspa.com`. The platform also serves an English edition at `/en`._
 
 ## From browsing treatments to contacting reception
 
 A service page needs to answer practical questions about a treatment while giving visitors a clear way to contact the spa. The catalog organizes treatments by category and presents duration and pricing when the service record provides them. Training and journal pages give visitors a separate place to explore courses and articles. The booking form carries the journey into a request for a preferred date and time. Reception can contact the customer, confirm the request, or cancel it through the booking workspace.
+
+![Việt Hàn Âu Hàn Spa service catalog listing and empty appointment-request form side by side](assets/readme/spa-services-booking.webp)
+
+_Live Vietnamese service catalog (`/dich-vu`) and empty appointment-request form (`/dat-lich`). Submitting records a preferred time for reception review — not an instant confirmed booking. No forms were submitted and no recognizable models are shown._
 
 ## Engineering the catalog and the appointment handoff
 
